@@ -21,7 +21,7 @@ What you expected to happen.
 What actually happened.
 
 ## Diagnostic Output
-The app has a built-in debug feature (Settings → Debug Tape) that captures playback and connectivity events. If your bug is related to audio playback or network issues, attaching the tape output helps a lot.
+SpokenFeeds Mixer only: the app has a built-in debug feature (Settings → Debug Tape) that captures playback and connectivity events. If your bug is related to audio playback or network issues, attaching the tape output helps a lot.
 
 > **Privacy note:** The tape log may include article titles, feed names, and music playlist names from your library. It does **not** contain your email address, authentication tokens, or audio file content. Only attach it if you're comfortable sharing that information publicly.
 
@@ -34,11 +34,14 @@ The app has a built-in debug feature (Settings → Debug Tape) that captures pla
 
 </details>
 
+## App
+Mixer / Builder / Galaxy (Signal Salvage) / Match (Picture Match)
+
 ## Platform
 - **Device:** e.g. iPhone 15 Pro / MacBook Air M2
 - **OS Version:** e.g. iOS 18.2 / macOS 15.2
-- **App Version:** e.g. 1.3.0 (found in Settings)
-- **Where:** Web app / iOS app
+- **App Version:** e.g. 1.3.0 (found in Settings or the menu)
+- **Where:** Web / iOS app
 
 ## Additional Context
 Any other relevant information, screenshots, or recordings.
